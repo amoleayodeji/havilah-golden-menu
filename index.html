@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAVILAH GOLDEN RESTAURANT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+      color: #1a202c;
+    }
+
+    .menu-header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .menu-header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+
+    .menu-header p {
+      font-size: 1rem;
+      opacity: 0.9;
+      letter-spacing: 1px;
+    }
+
+    .accent-line {
+      width: 60px;
+      height: 3px;
+      background: #3b82f6;
+      margin: 1rem auto;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3rem 1rem;
+    }
+
+    .section {
+      margin-bottom: 3rem;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 0.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid #3b82f6;
+      display: inline-block;
+    }
+
+    .section-subtitle {
+      font-size: 0.875rem;
+      color: #64748b;
+      margin-bottom: 2rem;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .menu-item {
+      background: white;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+      border-left: 4px solid #3b82f6;
+    }
+
+    .menu-item:hover {
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      margin-bottom: 0.75rem;
+      gap: 1rem;
+    }
+
+    .item-name {
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    .item-price {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: #3b82f6;
+      white-space: nowrap;
+    }
+
+    .item-description {
+      font-size: 0.875rem;
+      color: #64748b;
+      line-height: 1.5;
+      margin-top: 0.5rem;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #64748b;
+      font-size: 0.875rem;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      .menu-header h1 {
+        font-size: 1.75rem;
+      }
+
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .container {
+        padding: 2rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="menu-header">
+    <h1>HAVILAH GOLDEN RESTAURANT</h1>
+    <p>Experience Excellence in Every Bite</p>
+    <div class="accent-line"></div>
+  </div>
+
+  <!-- Menu Content -->
+  <div class="container">
+    <!-- Appetizers Section -->
+    <div class="section">
+      <h2 class="section-title">Appetizers</h2>
+      <p class="section-subtitle">Start your meal with our signature starters</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Golden Spring Rolls</div>
+              <div class="item-description">Crispy rolls filled with fresh vegetables and spices</div>
+            </div>
+            <div class="item-price">$7.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Herb Infused Samosas</div>
+              <div class="item-description">Perfectly fried pastries with spiced potato and peas</div>
+            </div>
+            <div class="item-price">$6.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Calamari Medley</div>
+              <div class="item-description">Tender squid rings with garlic and lemon sauce</div>
+            </div>
+            <div class="item-price">$9.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Courses Section -->
+    <div class="section">
+      <h2 class="section-title">Main Courses</h2>
+      <p class="section-subtitle">Our chef's finest creations, prepared with premium ingredients</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Grilled Salmon Supreme</div>
+              <div class="item-description">Wild salmon with dill butter sauce, served with seasonal vegetables and pilaf</div>
+            </div>
+            <div class="item-price">$24.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Tenderloin Steak</div>
+              <div class="item-description">Premium cut with mushroom reduction and truffle mashed potatoes</div>
+            </div>
+            <div class="item-price">$32.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Chicken Magnifico</div>
+              <div class="item-description">Herb-roasted chicken breast with white wine sauce and roasted root vegetables</div>
+            </div>
+            <div class="item-price">$18.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Vegetarian Delight</div>
+              <div class="item-description">Seasonal vegetables with quinoa, asparagus, and basil oil</div>
+            </div>
+            <div class="item-price">$15.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Lobster Tail Extravaganza</div>
+              <div class="item-description">Fresh lobster tail with saffron butter and champagne sauce</div>
+            </div>
+            <div class="item-price">$38.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Duck Confit</div>
+              <div class="item-description">Tender duck leg with cherry gastrique and polenta</div>
+            </div>
+            <div class="item-price">$26.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sides Section -->
+    <div class="section">
+      <h2 class="section-title">Sides</h2>
+      <p class="section-subtitle">Perfect accompaniments to complement your meal</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Truffle Fries</div>
+              <div class="item-description">Hand-cut fries with truffle oil and parmesan</div>
+            </div>
+            <div class="item-price">$5.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Garlic Butter Rice</div>
+              <div class="item-description">Fragrant jasmine rice with roasted garlic</div>
+            </div>
+            <div class="item-price">$4.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Grilled Asparagus Bundle</div>
+              <div class="item-description">Seasonal asparagus with hollandaise sauce</div>
+            </div>
+            <div class="item-price">$6.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desserts Section -->
+    <div class="section">
+      <h2 class="section-title">Desserts</h2>
+      <p class="section-subtitle">Sweet endings to remember</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Chocolate Lava Cake</div>
+              <div class="item-description">Warm chocolate cake with flowing center, vanilla ice cream</div>
+            </div>
+            <div class="item-price">$8.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Golden Crème Brûlée</div>
+              <div class="item-description">Classic vanilla bean custard with caramelized sugar top</div>
+            </div>
+            <div class="item-price">$7.99</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Strawberry Cheesecake</div>
+              <div class="item-description">New York style cheesecake with fresh strawberry compote</div>
+            </div>
+            <div class="item-price">$8.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Beverages Section -->
+    <div class="section">
+      <h2 class="section-title">Beverages</h2>
+      <p class="section-subtitle">Quench your thirst with our premium selections</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">House Wine Selection</div>
+              <div class="item-description">Curated wines by the glass or bottle</div>
+            </div>
+            <div class="item-price">$6.99+</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Craft Cocktails</div>
+              <div class="item-description">Signature drinks crafted by our expert mixologists</div>
+            </div>
+            <div class="item-price">$9.99+</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="item-header">
+            <div>
+              <div class="item-name">Fresh Juices</div>
+              <div class="item-description">Orange, apple, cranberry, or seasonal blends</div>
+            </div>
+            <div class="item-price">$4.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p><strong>HAVILAH GOLDEN RESTAURANT</strong></p>
+    <p>Fine Dining Excellence Since 2015</p>
+    <p style="margin-top: 1rem; font-size: 0.75rem;">📍 Hours: Mon-Thu 11am-10pm | Fri-Sat 11am-11pm | Sun 12pm-10pm</p>
+  </div>
+</body>
+</html>
